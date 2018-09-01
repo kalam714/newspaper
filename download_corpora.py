@@ -3,6 +3,8 @@
 Downloads the necessary NLTK models and corpora required to support
 all of newspaper's features. Modify for your own needs.
 """
+import utils.transport
+import utils.session
 import nltk
 
 REQUIRED_CORPORA = [
